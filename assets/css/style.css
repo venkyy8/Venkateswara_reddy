@@ -1,0 +1,68 @@
+:root{--bg1:#0b0210;--bg2:#15061a;--accent:#ff2d95;--accent2:#7c5cff;--muted:#a6b0bb;--card:#0f1720;--fg:#eef6ff}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:var(--fg);background:linear-gradient(180deg,var(--bg1),var(--bg2))}
+a{color:inherit}
+.site-header{position:fixed;top:0;left:0;right:0;z-index:40;background:transparent;padding:18px 28px}
+.nav{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.signature{font-family:'Segoe Script',cursive;color:var(--fg);opacity:0.95;font-size:1.05rem}
+.nav-links{display:flex;gap:20px;align-items:center;list-style:none;margin:0;padding:0}
+.nav-links a{color:var(--muted);text-decoration:none;padding:6px 8px;border-radius:6px}
+.nav-links a.active{color:var(--fg);border-bottom:3px solid var(--accent);padding-bottom:4px}
+.hero{display:flex;align-items:center;min-height:88vh;padding-top:70px}
+.container{max-width:1200px;margin:0 auto;display:flex;gap:40px;align-items:center;padding:20px}
+.left{flex:1;min-width:300px}
+.right{flex:1;display:flex;justify-content:flex-end;align-items:center}
+.greet{color:var(--muted);margin:0;font-size:1.05rem}
+.hero-name{font-size:3.2rem;margin:6px 0;color:linear-gradient(90deg,var(--accent),var(--accent2));letter-spacing:0.4px}
+.role-pill{display:inline-block;margin:10px 0;padding:8px 12px;border-radius:20px;background:rgba(255,255,255,0.04);color:var(--muted);font-weight:600}
+.hero-desc{color:var(--muted);max-width:680px;line-height:1.6}
+.socials{margin-top:16px;display:flex;gap:12px}
+.socials a{color:var(--muted);text-decoration:none;border-radius:6px;background:rgba(255,255,255,0.02);padding:6px 10px}
+.cta{margin-top:20px;display:flex;gap:12px}
+.btn{padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:white}
+.btn.secondary{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--fg)}
+.hero-image{width:420px;height:540px;object-fit:cover;border-radius:12px;box-shadow:0 30px 80px rgba(2,6,23,0.7);border:6px solid rgba(255,255,255,0.02)}
+.content{max-width:900px;margin:40px auto;padding:20px}
+.content-inner{background:rgba(255,255,255,0.02);padding:24px;border-radius:12px}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:18px}
+.project-card{background:rgba(255,255,255,0.02);padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+.site-footer{max-width:1200px;margin:30px auto;color:var(--muted);padding:10px 20px;text-align:center}
+.role-pill-border{display:inline-block;margin:10px 0;padding:8px 12px;border-radius:20px;background:transparent;color:var(--muted);font-weight:600;border:1px solid var(--muted)}
+.social-buttons{margin-top:20px}
+.social-btn{display:inline-block;padding:12px 22px;margin-bottom:12px;border-radius:8px;font-weight:600;text-decoration:none;transition:all 0.3s ease;letter-spacing:0.5px}
+.social-btn.linkedin{background-color:#ffffff;color:#0077b5;border:2px solid #0077b5}
+.social-btn.linkedin:hover{background-color:#0077b5;color:#ffffff;box-shadow:0 5px 15px rgba(0,119,181,0.3)}
+.social-btn.github{background-color:#ffffff;color:#24292e;border:2px solid #24292e}
+.social-btn.github:hover{background-color:#24292e;color:#ffffff;box-shadow:0 5px 15px rgba(0,0,0,0.3)}
+.tech-stack{margin:15px 0;display:flex;flex-wrap:wrap;gap:10px}
+.tech-badge{padding:6px 12px;border-radius:6px;background-color:#f1f5f9;border:1px solid #cbd5e1;font-size:13px;font-weight:600;color:#1e293b;transition:0.3s ease}
+.tech-badge:hover{background-color:#2563eb;color:#ffffff;border-color:#2563eb}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:25px;margin-top:25px}
+.project-card{background:rgba(255,255,255,0.03);padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.05);transition:all 0.3s ease}
+.project-card:hover{transform:translateY(-6px);box-shadow:0 15px 40px rgba(0,0,0,0.4);border-color:var(--accent)}
+.project-card h3{margin-bottom:12px;font-size:18px;color:var(--fg)}
+.project-card ul{padding-left:18px;margin-bottom:12px;color:var(--muted)}
+.project-card a{display:inline-block;margin-top:10px;text-decoration:none;font-weight:600;color:var(--accent)}
+.project-card a:hover{color:var(--accent2)}
+.tech-title{margin-top:10px;margin-bottom:8px;font-weight:600;font-size:14px;color:var(--muted)}
+.tech-stack{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.tech-badge{padding:6px 12px;border-radius:6px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);font-size:12px;font-weight:600;color:var(--fg);transition:0.3s ease}
+.tech-badge:hover{background:linear-gradient(90deg,var(--accent),var(--accent2));border-color:transparent;color:white}
+.resume-links {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.resume-links a {
+  text-decoration: none;
+  color: #0a66c2;
+  font-weight: 600;
+  margin: 0 5px;
+}
+
+.resume-links a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width:900px){.container{flex-direction:column-reverse;align-items:center}.hero-image{width:260px;height:340px}}
